@@ -29,7 +29,8 @@ You need a free GitHub account.
    **Keep my email addresses private** in GitHub's email settings and first run
    `git config user.email` with the `noreply` address it shows you.
 3. In the repository, open **Settings > Pages** and set **Source** to
-   **GitHub Actions**.
+   **GitHub Actions**, not "Deploy from a branch". (The branch option shows this
+   README in place of the website.)
 4. Open **Actions > Update listings and publish > Run workflow**. (The run started
    by your first push fails if Pages was not switched on yet. That is fine.)
 5. After a few minutes the site is at `https://YOUR-NAME.github.io/opportunities/`.

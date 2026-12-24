@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opportunities: remote jobs, UN jobs, grants, funding and calls for papers</title>
+  <meta name="description" content="Current remote jobs, UN jobs, grants, project and research funding, conference funding, internships, consultancies and calls for papers, collected daily with links to the original posts.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5e55'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h9' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#results">Skip to listings</a>
+
+  <header class="top">
+    <div class="wrap">
+      <h1>Opportunities</h1>
+      <p class="intro">Jobs, grants, funding and calls for papers from around the web, each linked to its original post.</p>
+      <p class="updated" id="updated"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form class="controls" id="controls" role="search">
+      <div class="search">
+        <label for="q">Search</label>
+        <input id="q" type="search" placeholder="Title, organisation or place" autocomplete="off">
+      </div>
+      <div>
+        <label for="when">Deadline</label>
+        <select id="when">
+          <option value="">Any time</option>
+          <option value="7">Within 7 days</option>
+          <option value="30">Within 30 days</option>
+          <option value="dated">Has a deadline</option>
+        </select>
+      </div>
+      <div>
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="deadline">Closing soon</option>
+          <option value="later">Closing last</option>
+          <option value="newest">Newest</option>
+        </select>
+      </div>
+    </form>
+
+    <div class="cats" id="cats" role="group" aria-label="Category"></div>
+
+    <p class="status" id="status" role="status">Loading listings…</p>
+    <ol class="list" id="results" tabindex="-1"></ol>
+    <button class="more" id="more" type="button" hidden>Show more</button>
+    <noscript><p>This page needs JavaScript to show the listings.</p></noscript>
+  </main>
+
+  <footer class="wrap">
+    <details id="sources">
+      <summary>Where these listings come from</summary>
+      <p>Listings are collected automatically and may be out of date or incomplete. Always check the original post before you apply, and never pay to apply for a job.</p>
+      <ul id="source-list"></ul>
+    </details>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

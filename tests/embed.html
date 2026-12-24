@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Imitates a Google Sites page with the site embedded. Serve the project folder and open /tests/embed.html -->
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embed test</title>
+<style>
+  body { margin: 0; font-family: sans-serif; }
+  h1 { padding: 1rem; margin: 0; }
+  iframe { display: block; width: min(100% - 2rem, 70rem); height: 800px; margin: 0 auto; border: 0; }
+  p { padding: 1rem; }
+</style>
+<h1>My Google Site</h1>
+<iframe src="/site/index.html" title="Opportunities"
+  sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"></iframe>
+<p>Content below the embed</p>
+</html>
